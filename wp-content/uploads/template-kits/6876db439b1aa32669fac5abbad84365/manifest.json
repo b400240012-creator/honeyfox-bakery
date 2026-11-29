@@ -1,0 +1,1763 @@
+{
+    "manifest_version": "1.0.20",
+    "title": "Bakery.co - Bakery Shop Elementor Template Kit",
+    "page_builder": "elementor",
+    "kit_version": "3.011",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.png",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/ez-std.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Menu",
+            "screenshot": "screenshots\/menu.png",
+            "source": "templates\/menu.json",
+            "preview_url": "https:\/\/ez-std.com\/bakeryshop\/template-kit\/menu\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Reservation",
+            "screenshot": "screenshots\/reservation.png",
+            "source": "templates\/reservation.json",
+            "preview_url": "https:\/\/ez-std.com\/bakeryshop\/template-kit\/reservation\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "404",
+            "screenshot": "screenshots\/404.png",
+            "source": "templates\/404.json",
+            "preview_url": "https:\/\/ez-std.com\/bakeryshop\/template-kit\/404\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-404",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Job Vacancy",
+            "screenshot": "screenshots\/job-vacancy.png",
+            "source": "templates\/job-vacancy.json",
+            "preview_url": "https:\/\/ez-std.com\/bakeryshop\/template-kit\/job-vacancy\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Team",
+            "screenshot": "screenshots\/team.png",
+            "source": "templates\/team.json",
+            "preview_url": "https:\/\/ez-std.com\/bakeryshop\/template-kit\/team\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-team",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.png",
+            "source": "templates\/services.json",
+            "preview_url": "https:\/\/ez-std.com\/bakeryshop\/template-kit\/services\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-services",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Testimonials",
+            "screenshot": "screenshots\/testimonials.png",
+            "source": "templates\/testimonials.json",
+            "preview_url": "https:\/\/ez-std.com\/bakeryshop\/template-kit\/testimonials\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-testimonial",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Our Gallery",
+            "screenshot": "screenshots\/our-gallery.png",
+            "source": "templates\/our-gallery.json",
+            "preview_url": "https:\/\/ez-std.com\/bakeryshop\/template-kit\/our-gallery\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-gallery",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.png",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/ez-std.com\/bakeryshop\/template-kit\/contact\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "FAQ",
+            "screenshot": "screenshots\/faq.png",
+            "source": "templates\/faq.json",
+            "preview_url": "https:\/\/ez-std.com\/bakeryshop\/template-kit\/faq\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-faq",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About Us",
+            "screenshot": "screenshots\/about-us.png",
+            "source": "templates\/about-us.json",
+            "preview_url": "https:\/\/ez-std.com\/bakeryshop\/template-kit\/about-us\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-about",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.png",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/ez-std.com\/bakeryshop\/template-kit\/home\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.png",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/ez-std.com\/bakeryshop\/?elementor_library=bakery-shop-2",
+            "type": "footer",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "footer",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Footer\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Elementor",
+            "version": "3.0.11",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "Elementor Pro",
+            "version": "3.0.5",
+            "file": "elementor-pro\/elementor-pro.php",
+            "author": "Elementor.com"
+        }
+    ],
+    "images": [
+        {
+            "filename": "bakery-products-on-wooden-background-EKM56ZE.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/bakery-products-on-wooden-background-EKM56ZE-800x359.jpg",
+            "templates": [
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/reservation.json",
+                    "name": "Reservation"
+                },
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 186840,
+            "dimensions": [
+                1440,
+                646
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-EKM56ZE"
+        },
+        {
+            "filename": "bakery-and-confectionery-products-HSQRM44-1.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/bakery-and-confectionery-products-HSQRM44-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 144267,
+            "dimensions": [
+                280,
+                280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-HSQRM44"
+        },
+        {
+            "filename": "sandwiches-CTKSQH8.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/sandwiches-CTKSQH8.jpg",
+            "templates": [
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 119575,
+            "dimensions": [
+                280,
+                280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-CTKSQH8"
+        },
+        {
+            "filename": "cake-with-nut-YTRAZ5G.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/cake-with-nut-YTRAZ5G.jpg",
+            "templates": [
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 106231,
+            "dimensions": [
+                280,
+                280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-YTRAZ5G"
+        },
+        {
+            "filename": "bakery-products-PGENQTD.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/bakery-products-PGENQTD.jpg",
+            "templates": [
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 166484,
+            "dimensions": [
+                280,
+                280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-PGENQTD"
+        },
+        {
+            "filename": "sweet-dessert-with-chocolate-and-close-up-S9YHR6A.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/sweet-dessert-with-chocolate-and-close-up-S9YHR6A-800x249.jpg",
+            "templates": [
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 124756,
+            "dimensions": [
+                1440,
+                449
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-S9YHR6A"
+        },
+        {
+            "filename": "bakery-products-on-wood-PSDKV3A.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/bakery-products-on-wood-PSDKV3A.jpg",
+            "templates": [
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 118348,
+            "dimensions": [
+                558,
+                351
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-PSDKV3A"
+        },
+        {
+            "filename": "croissant-RJY3DV.png",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/croissant-RJY3DV.png",
+            "templates": [
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 59987,
+            "dimensions": [
+                285,
+                266
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/croissant-RJY3DV"
+        },
+        {
+            "filename": "mars-ui-essential-icon-color-1-WA5RPTS.png",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/mars-ui-essential-icon-color-1-WA5RPTS.png",
+            "templates": [
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/reservation.json",
+                    "name": "Reservation"
+                },
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 365,
+            "dimensions": [
+                48,
+                48
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-WA5RPTS"
+        },
+        {
+            "filename": "mars-ui-essential-icon-color-1-WA5RPTS-1.png",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/mars-ui-essential-icon-color-1-WA5RPTS-1.png",
+            "templates": [
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/reservation.json",
+                    "name": "Reservation"
+                },
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 694,
+            "dimensions": [
+                48,
+                48
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-WA5RPTS"
+        },
+        {
+            "filename": "mars-ui-essential-icon-color-1-WA5RPTS-2.png",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/mars-ui-essential-icon-color-1-WA5RPTS-2.png",
+            "templates": [
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/reservation.json",
+                    "name": "Reservation"
+                },
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 711,
+            "dimensions": [
+                48,
+                48
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-WA5RPTS"
+        },
+        {
+            "filename": "mars-ui-essential-icon-color-1-WA5RPTS-3.png",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/mars-ui-essential-icon-color-1-WA5RPTS-3.png",
+            "templates": [
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/reservation.json",
+                    "name": "Reservation"
+                },
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 543,
+            "dimensions": [
+                48,
+                48
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-WA5RPTS"
+        },
+        {
+            "filename": "cookie-DWX6FZ.png",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/cookie-DWX6FZ.png",
+            "templates": [
+                {
+                    "source": "templates\/reservation.json",
+                    "name": "Reservation"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 58088,
+            "dimensions": [
+                216,
+                209
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/cookie-DWX6FZ"
+        },
+        {
+            "filename": "unique-food-logos-bundle-DKQ4G6-2.png",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/unique-food-logos-bundle-DKQ4G6-2.png",
+            "templates": [
+                {
+                    "source": "templates\/reservation.json",
+                    "name": "Reservation"
+                },
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 22260,
+            "dimensions": [
+                325,
+                201
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/unique-food-logos-bundle-DKQ4G6"
+        },
+        {
+            "filename": "unique-food-logos-bundle-DKQ4G6.png",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/unique-food-logos-bundle-DKQ4G6.png",
+            "templates": [
+                {
+                    "source": "templates\/reservation.json",
+                    "name": "Reservation"
+                },
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 17071,
+            "dimensions": [
+                202,
+                201
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/unique-food-logos-bundle-DKQ4G6"
+        },
+        {
+            "filename": "unique-food-logos-bundle-DKQ4G6-1.png",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/unique-food-logos-bundle-DKQ4G6-1.png",
+            "templates": [
+                {
+                    "source": "templates\/reservation.json",
+                    "name": "Reservation"
+                },
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 26961,
+            "dimensions": [
+                452,
+                201
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/unique-food-logos-bundle-DKQ4G6"
+        },
+        {
+            "filename": "unique-food-logos-bundle-DKQ4G6-4.png",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/unique-food-logos-bundle-DKQ4G6-4.png",
+            "templates": [
+                {
+                    "source": "templates\/reservation.json",
+                    "name": "Reservation"
+                },
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 30752,
+            "dimensions": [
+                244,
+                200
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/unique-food-logos-bundle-DKQ4G6"
+        },
+        {
+            "filename": "unique-food-logos-bundle-DKQ4G6-3.png",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/unique-food-logos-bundle-DKQ4G6-3.png",
+            "templates": [
+                {
+                    "source": "templates\/reservation.json",
+                    "name": "Reservation"
+                },
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 31238,
+            "dimensions": [
+                376,
+                201
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/unique-food-logos-bundle-DKQ4G6"
+        },
+        {
+            "filename": "unnamed-file.png",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/unnamed-file.png",
+            "templates": [
+                {
+                    "source": "templates\/reservation.json",
+                    "name": "Reservation"
+                },
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 1441,
+            "dimensions": [
+                112,
+                75
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "bakery-products-P3TRKH6.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/bakery-products-P3TRKH6-800x359.jpg",
+            "templates": [
+                {
+                    "source": "templates\/404.json",
+                    "name": "404"
+                }
+            ],
+            "filesize": 282612,
+            "dimensions": [
+                1440,
+                646
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-P3TRKH6"
+        },
+        {
+            "filename": "woman-in-apron-working-in-bakery-5JNZYBE.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/woman-in-apron-working-in-bakery-5JNZYBE.jpg",
+            "templates": [
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 34915,
+            "dimensions": [
+                283,
+                256
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-5JNZYBE"
+        },
+        {
+            "filename": "woman-is-preparing-bakery-6689PUF.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/woman-is-preparing-bakery-6689PUF.jpg",
+            "templates": [
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 21926,
+            "dimensions": [
+                283,
+                256
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-6689PUF"
+        },
+        {
+            "filename": "cafe-or-shop-employees-portrait-55RM3LL.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/cafe-or-shop-employees-portrait-55RM3LL.jpg",
+            "templates": [
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 84913,
+            "dimensions": [
+                283,
+                256
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-55RM3LL"
+        },
+        {
+            "filename": "young-woman-smiling-to-camera-at-the-counter-in-a-P2UW3JY-1.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/young-woman-smiling-to-camera-at-the-counter-in-a-P2UW3JY-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 83541,
+            "dimensions": [
+                283,
+                256
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-P2UW3JY"
+        },
+        {
+            "filename": "customer-in-bakery-P6HEF94.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/customer-in-bakery-P6HEF94.jpg",
+            "templates": [
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 35505,
+            "dimensions": [
+                283,
+                256
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-P6HEF94"
+        },
+        {
+            "filename": "woman-working-in-bakery-shop-CN9R8EP.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/woman-working-in-bakery-shop-CN9R8EP.jpg",
+            "templates": [
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 80574,
+            "dimensions": [
+                283,
+                256
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-CN9R8EP"
+        },
+        {
+            "filename": "1-smiling-loving-couple-bakers-looking-at-notebook-PT32N6B.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/1-smiling-loving-couple-bakers-looking-at-notebook-PT32N6B.jpg",
+            "templates": [
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 85347,
+            "dimensions": [
+                283,
+                256
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PT32N6B"
+        },
+        {
+            "filename": "mars-communication-messaging-color-1-P42SLZA.png",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/mars-communication-messaging-color-1-P42SLZA.png",
+            "templates": [
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                }
+            ],
+            "filesize": 1053,
+            "dimensions": [
+                60,
+                67
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-P42SLZA"
+        },
+        {
+            "filename": "carefree-ginger-lady-making-selfie-on-nature-backg-WMCJBY7.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/carefree-ginger-lady-making-selfie-on-nature-backg-WMCJBY7.jpg",
+            "templates": [
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 101962,
+            "dimensions": [
+                280,
+                280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-WMCJBY7"
+        },
+        {
+            "filename": "potrait-of-happy-millennial-woman-sitting-on-sofa-82CG8TP.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/potrait-of-happy-millennial-woman-sitting-on-sofa-82CG8TP.jpg",
+            "templates": [
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 64576,
+            "dimensions": [
+                280,
+                280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-82CG8TP"
+        },
+        {
+            "filename": "people-youth-and-happiness-beautiful-girl-of-tende-3W5E6PB.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/people-youth-and-happiness-beautiful-girl-of-tende-3W5E6PB.jpg",
+            "templates": [
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 75750,
+            "dimensions": [
+                280,
+                280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-3W5E6PB"
+        },
+        {
+            "filename": "waist-up-portrait-of-cute-happy-european-redhead-m-NGH2M9S.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/waist-up-portrait-of-cute-happy-european-redhead-m-NGH2M9S.jpg",
+            "templates": [
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 79948,
+            "dimensions": [
+                280,
+                280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-NGH2M9S"
+        },
+        {
+            "filename": "homemade-bakery-concept-natural-organic-food-PW9FMJG.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/homemade-bakery-concept-natural-organic-food-PW9FMJG.jpg",
+            "templates": [
+                {
+                    "source": "templates\/job-vacancy.json",
+                    "name": "Job Vacancy"
+                },
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 219900,
+            "dimensions": [
+                558,
+                351
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-PW9FMJG"
+        },
+        {
+            "filename": "woman-is-preparing-bakery-AQBMNXF.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/woman-is-preparing-bakery-AQBMNXF.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 22860,
+            "dimensions": [
+                283,
+                256
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-AQBMNXF"
+        },
+        {
+            "filename": "smiling-loving-couple-bakers-looking-at-notebook-PT32N6B.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/smiling-loving-couple-bakers-looking-at-notebook-PT32N6B.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 225794,
+            "dimensions": [
+                558,
+                351
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PT32N6B"
+        },
+        {
+            "filename": "stylish-attractive-young-businesswoman-working-in-PB5DFZ5.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/stylish-attractive-young-businesswoman-working-in-PB5DFZ5.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 224681,
+            "dimensions": [
+                558,
+                351
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PB5DFZ5"
+        },
+        {
+            "filename": "young-woman-smiling-to-camera-at-the-counter-in-a-P2UW3JY.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/young-woman-smiling-to-camera-at-the-counter-in-a-P2UW3JY.jpg",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 91771,
+            "dimensions": [
+                280,
+                280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-P2UW3JY"
+        },
+        {
+            "filename": "bakery-line-icons-NEZP9KY-1.png",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/bakery-line-icons-NEZP9KY-1.png",
+            "templates": [
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 1691,
+            "dimensions": [
+                76,
+                76
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-NEZP9KY"
+        },
+        {
+            "filename": "delicious-fresh-homemade-chocolate-banana-cake-4A6D588.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/delicious-fresh-homemade-chocolate-banana-cake-4A6D588.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                }
+            ],
+            "filesize": 105906,
+            "dimensions": [
+                280,
+                280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-4A6D588"
+        },
+        {
+            "filename": "chocolate-cake-LUER6ZB.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/chocolate-cake-LUER6ZB.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                }
+            ],
+            "filesize": 94200,
+            "dimensions": [
+                280,
+                280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-LUER6ZB"
+        },
+        {
+            "filename": "cake-with-plums-PU5UY4R.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/cake-with-plums-PU5UY4R.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                }
+            ],
+            "filesize": 134778,
+            "dimensions": [
+                280,
+                280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-PU5UY4R"
+        },
+        {
+            "filename": "bakery-products-PN79JZL.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/bakery-products-PN79JZL.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                }
+            ],
+            "filesize": 173202,
+            "dimensions": [
+                280,
+                280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-PN79JZL"
+        },
+        {
+            "filename": "bakery-line-icons-NEZP9KY-3.png",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/bakery-line-icons-NEZP9KY-3.png",
+            "templates": [
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 2070,
+            "dimensions": [
+                77,
+                76
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-NEZP9KY"
+        },
+        {
+            "filename": "bakery-line-icons-NEZP9KY-4.png",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/bakery-line-icons-NEZP9KY-4.png",
+            "templates": [
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 1429,
+            "dimensions": [
+                76,
+                76
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-NEZP9KY"
+        },
+        {
+            "filename": "fresh-sandwiches-PCUNS9Q.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/fresh-sandwiches-PCUNS9Q.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                }
+            ],
+            "filesize": 135309,
+            "dimensions": [
+                280,
+                280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-PCUNS9Q"
+        },
+        {
+            "filename": "sandwich-with-meat-7BRVF75.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/sandwich-with-meat-7BRVF75.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                }
+            ],
+            "filesize": 125565,
+            "dimensions": [
+                280,
+                280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-7BRVF75"
+        },
+        {
+            "filename": "oatmeal-cookies-granola-cookies-PEK36LB.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/oatmeal-cookies-granola-cookies-PEK36LB.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                }
+            ],
+            "filesize": 119410,
+            "dimensions": [
+                280,
+                280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-PEK36LB"
+        },
+        {
+            "filename": "walnut-cookies-PTTCSUR.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/walnut-cookies-PTTCSUR.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                }
+            ],
+            "filesize": 120519,
+            "dimensions": [
+                280,
+                280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-PTTCSUR"
+        },
+        {
+            "filename": "cookies-PAEK986.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/cookies-PAEK986.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                }
+            ],
+            "filesize": 133390,
+            "dimensions": [
+                280,
+                280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-PAEK986"
+        },
+        {
+            "filename": "bakery-line-icons-NEZP9KY-2.png",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/bakery-line-icons-NEZP9KY-2.png",
+            "templates": [
+                {
+                    "source": "templates\/our-gallery.json",
+                    "name": "Our Gallery"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 2760,
+            "dimensions": [
+                76,
+                76
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-NEZP9KY"
+        },
+        {
+            "filename": "mars-communication-messaging-color-1-P42SLZA-1.png",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/mars-communication-messaging-color-1-P42SLZA-1.png",
+            "templates": [
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 1424,
+            "dimensions": [
+                60,
+                60
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-P42SLZA"
+        },
+        {
+            "filename": "mars-communication-messaging-color-1-P42SLZA-3.png",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/mars-communication-messaging-color-1-P42SLZA-3.png",
+            "templates": [
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 1739,
+            "dimensions": [
+                60,
+                60
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-P42SLZA"
+        },
+        {
+            "filename": "mars-communication-messaging-color-1-P42SLZA-4.png",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/mars-communication-messaging-color-1-P42SLZA-4.png",
+            "templates": [
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 824,
+            "dimensions": [
+                60,
+                45
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-P42SLZA"
+        },
+        {
+            "filename": "bakery-PWDTQJZ.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/bakery-PWDTQJZ.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 86328,
+            "dimensions": [
+                558,
+                351
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-PWDTQJZ"
+        },
+        {
+            "filename": "store-bakery-products-72HT8RT.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/store-bakery-products-72HT8RT.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 112700,
+            "dimensions": [
+                558,
+                351
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-72HT8RT"
+        },
+        {
+            "filename": "artisan-bakery-BYU4D7T.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/artisan-bakery-BYU4D7T.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 125413,
+            "dimensions": [
+                558,
+                351
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-BYU4D7T"
+        },
+        {
+            "filename": "bread-and-bakery-4VXTJRG.jpg",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/bread-and-bakery-4VXTJRG.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 94940,
+            "dimensions": [
+                558,
+                351
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-4VXTJRG"
+        },
+        {
+            "filename": "logos-2.png",
+            "thumbnail_url": "https:\/\/ez-std.com\/bakeryshop\/wp-content\/uploads\/sites\/8\/2021\/07\/logos-2.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 3756,
+            "dimensions": [
+                207,
+                83
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        }
+    ]
+}
